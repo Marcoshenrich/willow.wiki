@@ -4,7 +4,7 @@ Welcome to the Willow wiki!
 
 [Willow App Live]()
 
-* Feature list
+* [Feature list](https://github.com/Marcoshenrich/willow/wiki/Feature-List)
 * Schema
 * Sample State
 * Frontend Routes
