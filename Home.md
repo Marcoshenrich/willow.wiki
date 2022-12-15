@@ -1,8 +1,8 @@
-Welcome to the willow wiki!
+Welcome to the Willow wiki!
 
 # Willow Design Documents
 
-[willow App Live]()
+[Willow App Live]()
 
 * Feature list
 * Schema
