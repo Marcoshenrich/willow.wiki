@@ -6,7 +6,7 @@ Welcome to the Willow wiki!
 
 * [Feature list](https://github.com/Marcoshenrich/willow/wiki/Feature-List)
 * [Schema](https://github.com/Marcoshenrich/willow/wiki/Schema)
-* Sample State
+* [Sample State](https://github.com/Marcoshenrich/willow/wiki/Sample-State)
 * Frontend Routes
 * Backend Routes
 
