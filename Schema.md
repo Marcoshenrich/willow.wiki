@@ -1,7 +1,7 @@
 
 #users
 
-|  Column Names | Data Type    | Details                  |
+|  `Column Names` | Data Type    | Details                  |
 |:-------------:|--------------|--------------------------|
 | id            | integer      | pk, not null             |
 | username      | varchar(40)  | not null                 |
