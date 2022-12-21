@@ -1,5 +1,5 @@
 
-##users
+#users
 
 |  Column Names | Data Type    | Details                  |
 |:-------------:|--------------|--------------------------|
@@ -13,7 +13,7 @@
 + has many favorites
 + has many listings
 
-##listings
+#listings
 
 |  Column Name | Data Type    | Details                 |
 |:------------:|--------------|-------------------------|
@@ -35,7 +35,7 @@
 + belongs to owners
 + has many favorites
 
-##favorites (joins table)
+#favorites (joins table)
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -48,6 +48,8 @@
 + listing_id references listings
 + belongs to listing
 + user_id + listing_id are unique pairs
+
+#appointments (joins table)
 
 | Column Name | Data Type | Details                    |
 |:-----------:|-----------|----------------------------|
