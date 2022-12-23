@@ -1,7 +1,7 @@
 
 #users
 
-|  `Column Names` | Data Type    | Details                  |
+|  `Column Names` | `Data Type`    | `Details`                  |
 |:-------------:|--------------|--------------------------|
 | id            | integer      | pk, not null             |
 | username      | varchar(40)  | not null                 |
@@ -15,7 +15,7 @@
 
 #listings
 
-|  Column Name | Data Type    | Details                 |
+|  `Column Name` | `Data Type`    | `Details`                 |
 |:------------:|--------------|-------------------------|
 | id           | integer      | pk, not null            |
 | name         | varchar(255) | not null                |
@@ -37,7 +37,7 @@
 
 #favorites (joins table)
 
-| column name  | data type | details                        |
+| `column name`  | `data type` | `details`                      |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
 | `user_id`    | integer   | not null, indexed, foreign key |
@@ -51,7 +51,7 @@
 
 #appointments (joins table)
 
-| Column Name | Data Type | Details                    |
+| `Column Name` | `Data Type` | `Details`                   |
 |:-----------:|-----------|----------------------------|
 | id          | integer   | pk, not null               |
 | agent_id    | integer   | not null, ref: users.id    |
