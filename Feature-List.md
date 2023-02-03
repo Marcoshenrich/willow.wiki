@@ -11,10 +11,9 @@
 + Users can see the listings index.
 + Users can click into a listing to see its show page.
 + Listings have content and images.
-+ Listings have a dynamic modal that shows finance/price structure based on various user inputs.
 
 ### 4.Favorites - CRUD (1/3/23, 2 days)
-+ Users can favorite a listing from various parts of the website. 
++ Users can favorite a listing
 + Users can see a selection of their favorite listings. 
 + Favorite listings surface first in search
 
